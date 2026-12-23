@@ -5,6 +5,7 @@
   <a href="docs/BRING_YOUR_COMPUTE.md"><strong>Bring your compute</strong></a>&ensp;·&ensp;<a href="MINING.md">Mining guide</a>&ensp;·&ensp;<a href="#public-ghcr-images">Miner images</a>&ensp;·&ensp;<a href="#the-cathedral-ecosystem">Ecosystem</a>
 </p>
 <p align="center"><sub>Bittensor SN94&ensp;·&ensp;AMD SEV-SNP&ensp;·&ensp;Hardware-Verified Compute</sub></p>
+<p align="center"><sub><a href="https://cathedral.computer">cathedral.computer</a>&ensp;·&ensp;<a href="https://x.com/cathedralhq">X (@cathedralhq)</a></sub></p>
 
 > [!IMPORTANT]
 > **Bring your AMD SEV-SNP compute:** Compute mining is open to bare-metal AMD
